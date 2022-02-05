@@ -6,7 +6,7 @@ Optional, waits this many frames (the game runs at a fixed 60 fps) before runnin
 
 `action`
 
-The functionality to "call". See the Actions page for documentation
+The functionality to "call". See the [Actions](../Actions) page for documentation
 
 `args`
 
